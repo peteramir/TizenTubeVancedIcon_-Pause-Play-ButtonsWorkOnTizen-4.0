@@ -115,7 +115,7 @@ I also adapted and improved parts of VacuumTube's SponsorBlock implementation to
 
 - **Skip segments immediately upon seeking into them:** SponsorBlock detects when the playback position enters a segment's time range and skips it immediately, without requiring the user to play through the video normally to reach that segment.
 
-- **Improved end-screen handling:** When SponsorBlock skips an "Ending/Credits" segment at the end of a video, playback automatically advances to the next video instead of replaying the current one. (This behavior is supported by VacuumTube but does not work on Tizen 4.0.)
+- Improved end-screen handling: When SponsorBlock skips an "Ending/Credits" segment (or any segment located at the very end of a video), playback now automatically advances to the next video instead of restarting the current one. This is achieved by adjusting the segment's end time to leave the final second of the video unskipped, allowing YouTube's autoplay mechanism to trigger normally. This adjustment only applies to segments at the end of the video; segments at the beginning or middle remain completely unaffected. Successfully implemented and tested on Tizen 4.0.
 
 **Credits:** [VacuumTube](https://github.com/shy1132/VacuumTube/blob/main/src/preload/modules/sponsorblock.js) (original implementation adapted and improved).
 
