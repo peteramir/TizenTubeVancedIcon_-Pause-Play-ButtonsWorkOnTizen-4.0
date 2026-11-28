@@ -119,6 +119,8 @@ I also adapted and improved parts of VacuumTube's SponsorBlock implementation to
 
 **Credits:** [VacuumTube](https://github.com/shy1132/VacuumTube/blob/main/src/preload/modules/sponsorblock.js) (original implementation adapted and improved).
 
+**19- Adding an option to use words from "English" subtitle and present it word by word like "Auto-generated subtitle" to fix wrong spelling of "Auto-generated subtitle" is developing in progress ...⏳**
+
 ## ⚠️ Disclaimer
 
 **This is an independent, community-developed project and is not affiliated with, endorsed by, or officially associated with Samsung, Tizen, or YouTube.**
