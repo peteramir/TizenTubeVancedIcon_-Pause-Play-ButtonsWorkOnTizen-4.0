@@ -71,16 +71,9 @@ Note: *Subtitle sync* problem happends because v2.0.1 uses the official youtube 
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/remove_the_line_above_playlists_and_mix_videos.png" width="800" alt="Fix Subtitle Sync">
 
-**10- Splitted "Fix UI" option to 6 options** ( I recommend enabling only the first 4 options ) ( enabling "Fix UI" toggle option in [Reis's userScript](https://cdn.jsdelivr.net/npm/@foxreis/tizentube/dist/userScript.js) checks the first 5 options together ):
+**10- Adding an option to use words from "English" subtitle and present it word by word like "Auto-generated subtitle" to fix wrong spelling of "Auto-generated subtitle".**
 
-- Disable limited-memory mode.
-- Full-animation app quality.
-- Enable list animations.
-- Enable long press.
-- Remove app-quality class.
-- Keep app-quality class.
-
-**11- Being able to choose the client for user-agent spoofing:** ( haven't been tested this feature yet ).
+**11- Being able to choose the client for user-agent spoofing:** ( haven't been tested this feature yet ) ( still a demo feature ).
 
 - OFF (no spoofing).
 - Tizen 4.0 (Samsung 2018).
@@ -119,7 +112,14 @@ I also adapted and improved parts of VacuumTube's SponsorBlock implementation to
 
 **Credits:** [VacuumTube](https://github.com/shy1132/VacuumTube/blob/main/src/preload/modules/sponsorblock.js) (original implementation adapted and improved).
 
-**19- Adding an option to use words from "English" subtitle and present it word by word like "Auto-generated subtitle" to fix wrong spelling of "Auto-generated subtitle" is developing in progress ...⏳**
+**19- Splitted "Fix UI" option to 6 options** ( I recommend enabling only the first 4 options ) ( enabling "Fix UI" toggle option in [Reis's userScript](https://cdn.jsdelivr.net/npm/@foxreis/tizentube/dist/userScript.js) checks the first 5 options together ):
+
+- Disable limited-memory mode.
+- Full-animation app quality.
+- Enable list animations.
+- Enable long press.
+- Remove app-quality class.
+- Keep app-quality class.
 
 ## ⚠️ Disclaimer
 
