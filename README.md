@@ -154,16 +154,9 @@ https://github.com/user-attachments/assets/54d68f77-ade2-4d71-87ad-0c52a7596750
 
 I used [ffmpeg command](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/ffmpeg_compression_command.txt) to compress the video to upload it + used an open source screen recorder [ShareX](https://github.com/ShareX/ShareX) to record the video.
 
-### 11- Being able to choose the client for user-agent spoofing:
+### 11- Disable Automatic Video Title Translation
 
-( haven't been tested this feature yet ) ( still a demo feature ).
-
-- OFF (no spoofing).
-- Tizen 4.0 (Samsung 2018).
-- Sony SOV38 (Android 10).
-- Chromecast (Android 14).
-- TCL Smart TV Pro (Android 12).
-- Amazon AFTMM (Android 7.1.2)
+<img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/Disable_Automatic_Video_Title_Translation.jpg" width="800" alt="Disable Automatic Video Title Translation">
 
 ### 12- "pause" + "play" buttons works on Tizen 4.0 legacy Remote.
 
@@ -206,7 +199,16 @@ I also adapted and improved parts of VacuumTube's SponsorBlock implementation to
 - Remove app-quality class.
 - Keep app-quality class.
 
-### 20- Disable Automatic Video Title Translation
+### 20- Being able to choose the client for user-agent spoofing:
+
+( haven't been tested this feature yet ) ( still a demo feature ).
+
+- OFF (no spoofing).
+- Tizen 4.0 (Samsung 2018).
+- Sony SOV38 (Android 10).
+- Chromecast (Android 14).
+- TCL Smart TV Pro (Android 12).
+- Amazon AFTMM (Android 7.1.2)
 
 ## ⚠️ Disclaimer
 
