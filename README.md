@@ -206,6 +206,8 @@ I also adapted and improved parts of VacuumTube's SponsorBlock implementation to
 - Remove app-quality class.
 - Keep app-quality class.
 
+### 20- Disable Automatic Video Title Translation
+
 ## ⚠️ Disclaimer
 
 **This is an independent, community-developed project and is not affiliated with, endorsed by, or officially associated with Samsung, Tizen, or YouTube.**
