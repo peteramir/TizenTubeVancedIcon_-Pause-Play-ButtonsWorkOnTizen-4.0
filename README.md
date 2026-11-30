@@ -160,6 +160,8 @@ I used [ffmpeg command](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-
 
 ### 12- Display Full Video Title.
 
+<img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/Display_Full_Video_Title.jpg" width="800" alt="Display Full Video Title">
+
 ### 13- "pause" + "play" buttons works on Tizen 4.0 legacy Remote.
 
 you can see its code [here](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/standalone/service/patch.js)
