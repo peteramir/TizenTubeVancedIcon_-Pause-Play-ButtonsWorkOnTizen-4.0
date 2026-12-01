@@ -162,25 +162,29 @@ I used [ffmpeg command](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/Display_Full_Video_Title.jpg" width="800" alt="Display Full Video Title">
 
-### 13- "pause" + "play" buttons works on Tizen 4.0 legacy Remote.
+### 13- Resume Video After Accidental Exit
+
+### 14- Frame-by-Frame Seeking While Paused
+
+### 15- "pause" + "play" buttons works on Tizen 4.0 legacy Remote.
 
 you can see its code [here](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/standalone/service/patch.js)
 
-### 14- Refresh page 'F5' ( press on it after making changes in toggle options ).
+### 16- Refresh page 'F5' ( press on it after making changes in toggle options ).
 
-### 15- Restoring "Not interested" + "Don't recommend this channel" feature is still being developing...⏳
+### 17- Restoring "Not interested" + "Don't recommend this channel" feature is still being developing...⏳
 
-### 16- Black Amoled theme.
+### 18- Black Amoled theme.
 
 **Credits:** [axotube](https://github.com/TizenDroid/axotube) | [userScript github](https://raw.githubusercontent.com/TizenDroid/axotube/refs/heads/main/dist/userScript.js) | [userScript cdn.jsdelivr](https://cdn.jsdelivr.net/gh/TizenDroid/axotube/dist/userScript.js).
 
-### 17- Changed code of "Adblock".
+### 19- Changed code of "Adblock".
 
 **Credits:** [VacuumTube](https://github.com/shy1132/VacuumTube/blob/main/src/preload/modules/adblock.js).
 
-### 18- Black Amoled theme sidebar.
+### 20- Black Amoled theme sidebar.
 
-### 19- Modified SponsorBlock initialization to fix a memory leak.
+### 21- Modified SponsorBlock initialization to fix a memory leak.
 
 I also adapted and improved parts of VacuumTube's SponsorBlock implementation to introduce the following three enhancements:
 
@@ -192,7 +196,7 @@ I also adapted and improved parts of VacuumTube's SponsorBlock implementation to
 
 **Credits:** [VacuumTube](https://github.com/shy1132/VacuumTube/blob/main/src/preload/modules/sponsorblock.js) (original implementation adapted and improved).
 
-### 20- Splitted "Fix UI" option to 6 options
+### 22- Splitted "Fix UI" option to 6 options
 
 ( I recommend enabling only the first 4 options ) ( enabling "Fix UI" toggle option in [Reis's userScript](https://cdn.jsdelivr.net/npm/@foxreis/tizentube/dist/userScript.js) checks the first 5 options together ):
 
@@ -202,17 +206,6 @@ I also adapted and improved parts of VacuumTube's SponsorBlock implementation to
 - Enable long press.
 - Remove app-quality class.
 - Keep app-quality class.
-
-### 21- Being able to choose the client for user-agent spoofing:
-
-( haven't been tested this feature yet ) ( still a demo feature ).
-
-- OFF (no spoofing).
-- Tizen 4.0 (Samsung 2018).
-- Sony SOV38 (Android 10).
-- Chromecast (Android 14).
-- TCL Smart TV Pro (Android 12).
-- Amazon AFTMM (Android 7.1.2)
 
 ## ⚠️ Disclaimer
 
