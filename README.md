@@ -164,7 +164,11 @@ I used [ffmpeg command](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-
 
 ### 13- Resume Video After Accidental Exit
 
+https://github.com/user-attachments/assets/bd45afe5-6715-4e79-b18a-f2fd990e54fd
+
 ### 14- Frame-by-Frame Seeking While Paused
+
+https://github.com/user-attachments/assets/0fbd7666-69b7-4317-9ce9-a112516c14b6
 
 ### 15- "pause" + "play" buttons works on Tizen 4.0 legacy Remote.
 
