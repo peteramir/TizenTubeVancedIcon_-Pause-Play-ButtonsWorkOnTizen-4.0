@@ -219,6 +219,33 @@ I also adapted and improved parts of VacuumTube's SponsorBlock implementation to
 
 Send me a message on my [Telegram](https://t.me/username309x) and tell me if it helped you with your own Tizen 4.0.
 
+## Building from Source
+
+You should always clone from the latest release tag, since latest commit may contain incomplete features and bugs.
+
+Builds will be created in the standalone/releases/ folder.
+
+```sh
+git clone [https://github.com/shy1132/VacuumTube](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/tree/main)
+cd TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0
+
+# The DIAL server (built to the project root at dist/service.js).
+cd service
+npm install
+npx rollup -c rollup.config.js
+
+# standalone/service (it will automatically locate and copy `service.js` from above, and it will also copy our new `patch.js`).
+cd ../standalone/service
+npm install
+npm install -g @vercel/ncc https://github.com/reisxd/tizen.js/tarball/main
+npm run build
+
+# To make your own .wgt release ( note: Aa111111 is the password of my cert created by TizenStudio 'didn't upload it on the repo' , search if you can to make an unsigned .wgt file to install it later with [Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung/releases) ( to not need to install the whole TizenStudio just to make a .wgt unsigned release ) ( change the path of "tizenjs build" line to your .p12 certificate file ).
+cd standalone
+mkdir release
+tizenjs build . -t wgt -o release/TizenTube_userScript.wgt --author F:\PETER\TizenBrew\Tizen_Certificate\myprofile9/author.p12 --authorPwd Aa111111 -p public --ignore node_modules,/.*\.wgt$/,/userwidget/,/release/
+```
+
 ## Credits
 
 Forks I appreciate its work: [axotube](https://github.com/TizenDroid/axotube) | [KrX3D](https://github.com/KrX3D/TizenTube).
