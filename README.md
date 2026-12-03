@@ -162,11 +162,15 @@ I used [ffmpeg command](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/Display_Full_Video_Title.jpg" width="800" alt="Display Full Video Title">
 
-### 13- Resume Video After Accidental Exit
+### 13- Resume Video After Accidental Exit.
+
+the timestamp stored in RAM when you tap on "Exit" button accidentaly in remote. no request sent.
 
 https://github.com/user-attachments/assets/bd45afe5-6715-4e79-b18a-f2fd990e54fd
 
-### 14- Frame-by-Frame Seeking While Paused
+### 14- Frame-by-Frame Seeking While Paused.
+
+this option Doesn't work on Tizen 4.0 , works only on VaccumTube
 
 https://github.com/user-attachments/assets/0fbd7666-69b7-4317-9ce9-a112516c14b6
 
@@ -210,6 +214,30 @@ I also adapted and improved parts of VacuumTube's SponsorBlock implementation to
 - Enable long press.
 - Remove app-quality class.
 - Keep app-quality class.
+
+### 23- Fix Long Press on Initial Home Feed
+
+it re-fetch the first home feed to make long press menu works on it ( because v2.0.1 executed the userscript.js after the page is loaded ; so long press button menu works on new fetched home feed ) ( still a demo feature ).
+
+### 24- Hide: Super Thanks,join...etc
+
+a toggle option to disable whatever you want from these optios:
+
+- Super Thanks
+- Join
+- Ask
+- Comments
+- Next
+- Previous
+- Description
+
+### 25- Hide: feedback,stats for nerds
+
+a toggle option to disable whatever you want from these optios:
+
+- Report
+- Feedback
+- Stats for nerds
 
 ## ⚠️ Disclaimer
 
