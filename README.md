@@ -61,9 +61,15 @@ playlists when visiting a channel">
 
 https://github.com/user-attachments/assets/573f9996-6547-4b88-9b5f-b60e29e2a1a0
 
+### 7- Replace the English keyboard with QWERTY keyboard ( I did it with Arabic keyboard too ).
+
+<img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/English_QWERTY_keyboard.png" alt="QWERTY English Keyboard">
+
+<img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/Arabic_keyboard.png" alt="Arabic keyboard">
+
 **Note:** This Video recorded on pc with [VaccumTube](https://github.com/shy1132/VacuumTube) and just used my [userScript](https://cdn.jsdelivr.net/npm/@shadowtube/tizentube-noanimations/dist/userScript.js) + used this small python code to show the buttons on the screen when I tap on it [here](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/tizen40_remote_overlay.py). The same behaviour EXACTLY happends on Tizen 4.0 | I used [ffmpeg command](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/ffmpeg_compression_command.txt) to compress the video to upload it + used an open source screen recorder [ShareX](https://github.com/ShareX/ShareX) to record the video.
 
-### 7- "Fix Subtitle Sync"
+### 8- "Fix Subtitle Sync"
 
 I added an option below "Turn off screen" option. It fixes subtitle synchronization issues by setting the subtitle container width to 66% of the TV screen.
 
@@ -78,15 +84,15 @@ I added an option below "Turn off screen" option. It fixes subtitle synchronizat
 
 Enable only the first 4 options in "Fix UI" to not break subtitle sync in most videos.
 
-### 8- change border color of focused video ( to be lighter to your eyes instead of using the solid white color ).
+### 9- change border color of focused video ( to be lighter to your eyes instead of using the solid white color ).
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/focused_video_border_color.png" alt="Change border color of focused video">
 
-### 9- Remove the grey line which is on top of the thumbnail of playlist,mix videos.
+### 10- Remove the grey line which is on top of the thumbnail of playlist,mix videos.
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/remove_the_line_above_playlists_and_mix_videos.png" width="800" alt="Fix Subtitle Sync">
 
-### 10- English & Arabic subtitle word-by-word.
+### 11- English & Arabic subtitle word-by-word.
 
 I added two separate toggle options under **TizenTube Settings → Miscellaneous Settings**:
 
@@ -154,45 +160,45 @@ https://github.com/user-attachments/assets/54d68f77-ade2-4d71-87ad-0c52a7596750
 
 I used [ffmpeg command](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/ffmpeg_compression_command.txt) to compress the video to upload it + used an open source screen recorder [ShareX](https://github.com/ShareX/ShareX) to record the video.
 
-### 11- Disable Automatic Video Title Translation
+### 12- Disable Automatic Video Title Translation
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/Disable_Automatic_Video_Title_Translation.jpg" width="800" alt="Disable Automatic Video Title Translation">
 
-### 12- Display Full Video Title.
+### 13- Display Full Video Title.
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/Display_Full_Video_Title.jpg" width="800" alt="Display Full Video Title">
 
-### 13- Resume Video After Accidental Exit.
+### 14- Resume Video After Accidental Exit.
 
 the timestamp stored in RAM when you tap on "Exit" button accidentaly in remote. no request sent.
 
 https://github.com/user-attachments/assets/bd45afe5-6715-4e79-b18a-f2fd990e54fd
 
-### 14- Frame-by-Frame Seeking While Paused.
+### 15- Frame-by-Frame Seeking While Paused.
 
 this option Doesn't work on Tizen 4.0 , works only on VaccumTube
 
 https://github.com/user-attachments/assets/0fbd7666-69b7-4317-9ce9-a112516c14b6
 
-### 15- "pause" + "play" buttons works on Tizen 4.0 legacy Remote.
+### 16- "pause" + "play" buttons works on Tizen 4.0 legacy Remote.
 
 you can see its code [here](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/standalone/service/patch.js)
 
-### 16- Refresh page 'F5' ( press on it after making changes in toggle options ).
+### 17- Refresh page 'F5' ( press on it after making changes in toggle options ).
 
-### 17- Restoring "Not interested" + "Don't recommend this channel" feature is still being developing...⏳
+### 18- Restoring "Not interested" + "Don't recommend this channel" feature is still being developing...⏳
 
-### 18- Black Amoled theme.
+### 19- Black Amoled theme.
 
 **Credits:** [axotube](https://github.com/TizenDroid/axotube) | [userScript github](https://raw.githubusercontent.com/TizenDroid/axotube/refs/heads/main/dist/userScript.js) | [userScript cdn.jsdelivr](https://cdn.jsdelivr.net/gh/TizenDroid/axotube/dist/userScript.js).
 
-### 19- Changed code of "Adblock".
+### 20- Changed code of "Adblock".
 
 **Credits:** [VacuumTube](https://github.com/shy1132/VacuumTube/blob/main/src/preload/modules/adblock.js).
 
-### 20- Black Amoled theme sidebar.
+### 21- Black Amoled theme sidebar.
 
-### 21- Modified SponsorBlock initialization to fix a memory leak.
+### 22- Modified SponsorBlock initialization to fix a memory leak.
 
 I also adapted and improved parts of VacuumTube's SponsorBlock implementation to introduce the following three enhancements:
 
@@ -204,7 +210,7 @@ I also adapted and improved parts of VacuumTube's SponsorBlock implementation to
 
 **Credits:** [VacuumTube](https://github.com/shy1132/VacuumTube/blob/main/src/preload/modules/sponsorblock.js) (original implementation adapted and improved).
 
-### 22- Splitted "Fix UI" option to 6 options
+### 23- Splitted "Fix UI" option to 6 options
 
 ( I recommend enabling only the first 4 options ) ( enabling "Fix UI" toggle option in [Reis's userScript](https://cdn.jsdelivr.net/npm/@foxreis/tizentube/dist/userScript.js) checks the first 5 options together ):
 
@@ -215,11 +221,11 @@ I also adapted and improved parts of VacuumTube's SponsorBlock implementation to
 - Remove app-quality class.
 - Keep app-quality class.
 
-### 23- Fix Long Press on Initial Home Feed
+### 24- Fix Long Press on Initial Home Feed
 
 it re-fetch the first home feed to make long press menu works on it ( because v2.0.1 executed the userscript.js after the page is loaded ; so long press button menu works on new fetched home feed ) ( still a demo feature ).
 
-### 24- Hide: Super Thanks,join...etc
+### 25- Hide: Super Thanks,join...etc
 
 a toggle option to disable whatever you want from these optios:
 
@@ -231,7 +237,7 @@ a toggle option to disable whatever you want from these optios:
 - Previous
 - Description
 
-### 25- Hide: feedback,stats for nerds
+### 26- Hide: feedback,stats for nerds
 
 a toggle option to disable whatever you want from these optios:
 
