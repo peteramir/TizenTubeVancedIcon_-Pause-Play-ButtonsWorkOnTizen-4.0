@@ -63,7 +63,7 @@ https://github.com/user-attachments/assets/573f9996-6547-4b88-9b5f-b60e29e2a1a0
 
 **Note:** This Video recorded on pc with [VaccumTube](https://github.com/shy1132/VacuumTube) and just used my [userScript](https://cdn.jsdelivr.net/npm/@shadowtube/tizentube-noanimations/dist/userScript.js) + used this small python code to show the buttons on the screen when I tap on it [here](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/tizen40_remote_overlay.py). The same behaviour EXACTLY happends on Tizen 4.0 | I used [ffmpeg command](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/ffmpeg_compression_command.txt) to compress the video to upload it + used an open source screen recorder [ShareX](https://github.com/ShareX/ShareX) to record the video.
 
-### 7- Replace the English keyboard with QWERTY keyboard ( I did it with Arabic keyboard too ).
+### 7- Replace the English keyboard with QWERTY keyboard ( I did it with Arabic keyboard too ) ( it doesn't work on Tizen 4.0 , works only on VaccumTube ).
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/English_QWERTY_keyboard.png" alt="QWERTY English Keyboard">
 
