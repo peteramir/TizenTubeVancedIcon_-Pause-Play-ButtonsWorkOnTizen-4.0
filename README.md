@@ -260,7 +260,7 @@ You should always clone from the latest release tag, since latest commit may con
 Builds will be created in the standalone/releases/ folder.
 
 ```sh
-git clone [https://github.com/shy1132/VacuumTube](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/tree/main)
+git clone https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/tree/main
 cd TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0
 
 # The DIAL server (built to the project root at dist/service.js).
