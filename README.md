@@ -63,7 +63,7 @@ https://github.com/user-attachments/assets/573f9996-6547-4b88-9b5f-b60e29e2a1a0
 
 **Note:** This Video recorded on pc with [VaccumTube](https://github.com/shy1132/VacuumTube) and just used my [userScript](https://cdn.jsdelivr.net/npm/@shadowtube/tizentube-noanimations/dist/userScript.js) + used this small python code to show the buttons on the screen when I tap on it [here](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/tizen40_remote_overlay.py). The same behaviour EXACTLY happends on Tizen 4.0 | I used [ffmpeg command](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/ffmpeg_compression_command.txt) to compress the video to upload it + used an open source screen recorder [ShareX](https://github.com/ShareX/ShareX) to record the video.
 
-### 7- Replace the English keyboard with QWERTY keyboard ( I did it with Arabic keyboard too ) ( it doesn't work on Tizen 4.0 , works only on VaccumTube ).
+### 7- Replace the English keyboard with QWERTY keyboard.
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/English_QWERTY_keyboard.png" alt="QWERTY English Keyboard">
 
@@ -176,7 +176,7 @@ https://github.com/user-attachments/assets/bd45afe5-6715-4e79-b18a-f2fd990e54fd
 
 ### 15- Frame-by-Frame Seeking While Paused.
 
-this option Doesn't work on Tizen 4.0 , works only on VaccumTube
+*Note: this option Doesn't work on Tizen 4.0 , works only on VaccumTube⚠️*
 
 https://github.com/user-attachments/assets/0fbd7666-69b7-4317-9ce9-a112516c14b6
 
@@ -186,7 +186,9 @@ you can see its code [here](https://github.com/peteramir/TizenTubeVancedIcon_-Pa
 
 ### 17- Refresh page 'F5' ( press on it after making changes in toggle options ).
 
-### 18- Restoring "Not interested" + "Don't recommend this channel" feature is still being developing...⏳
+### 18- Restoring "Not interested" + "Don't recommend this channel" feature
+
+Note: this feature is still being developing...⏳
 
 ### 19- Black Amoled theme.
 
@@ -222,6 +224,8 @@ I also adapted and improved parts of VacuumTube's SponsorBlock implementation to
 - Keep app-quality class.
 
 ### 24- Fix Long Press on Initial Home Feed
+
+Experimental feature⚠️
 
 it re-fetch the first home feed to make long press menu works on it ( because v2.0.1 executed the userscript.js after the page is loaded ; so long press button menu works on new fetched home feed ) ( still a demo feature ).
 
