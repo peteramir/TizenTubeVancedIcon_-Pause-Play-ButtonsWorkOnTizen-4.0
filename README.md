@@ -236,10 +236,11 @@ a toggle option to disable whatever you want from these optios:
 - Super Thanks
 - Join
 - Ask
+- Shop
 - Comments
+- Description
 - Next
 - Previous
-- Description
 
 ### 26- Hide: feedback,stats for nerds
 
