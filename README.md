@@ -285,6 +285,9 @@ mkdir release
 tizenjs build . -t wgt -o release/TizenTube_userScript.wgt --author F:\PETER\TizenBrew\Tizen_Certificate\myprofile9/author.p12 --authorPwd Aa111111 -p public --ignore node_modules,/.*\.wgt$/,/userwidget/,/release/
 ```
 
+Using Tizen 2.4 / Tizen 3 ?
+Try this [fork](https://github.com/numbereleven-a/TizenTube-old-tizen)
+
 ## Credits
 
 Forks I appreciate its work: [axotube](https://github.com/TizenDroid/axotube) | [KrX3D](https://github.com/KrX3D/TizenTube).
