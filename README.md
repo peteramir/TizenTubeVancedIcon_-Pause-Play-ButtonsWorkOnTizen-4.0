@@ -250,6 +250,9 @@ a toggle option to disable whatever you want from these optios:
 - Feedback
 - Stats for nerds
 
+Using Tizen 2.4 / Tizen 3 ?
+Try this [fork](https://github.com/numbereleven-a/TizenTube-old-tizen)
+
 ## ⚠️ Disclaimer
 
 **This is an independent, community-developed project and is not affiliated with, endorsed by, or officially associated with Samsung, Tizen, or YouTube.**
@@ -284,9 +287,6 @@ cd standalone
 mkdir release
 tizenjs build . -t wgt -o release/TizenTube_userScript.wgt --author F:\PETER\TizenBrew\Tizen_Certificate\myprofile9/author.p12 --authorPwd Aa111111 -p public --ignore node_modules,/.*\.wgt$/,/userwidget/,/release/
 ```
-
-Using Tizen 2.4 / Tizen 3 ?
-Try this [fork](https://github.com/numbereleven-a/TizenTube-old-tizen)
 
 ## Credits
 
