@@ -211,6 +211,10 @@ a toggle option to disable whatever you want from these optios:
 - Feedback
 - Stats for nerds
 
+### 27- Jump between Chapters using CH+/CH- + show chapter sections in the progress bar like Youtube Desktop
+
+Credits: [axotube](https://github.com/TizenDroid/axotube)
+
 ## ⚠️ Disclaimer
 
 **This is an independent, community-developed project and is not affiliated with, endorsed by, or officially associated with Samsung, Tizen, or YouTube.**
