@@ -22,15 +22,18 @@ I could fix "pause" and "play" buttons on Tizen 4.0 legacy TV with exact same re
 ( can be installed beside the installed app since my fork have a different packageID + different icon )
 
 I added these toggle options to [Reis's userScript.js](https://cdn.jsdelivr.net/npm/@foxreis/tizentube/dist/userScript.js):
+
 ### 1- Listing 3 videos in row for playlists.
 
 <img src="https://raw.githubusercontent.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/main/.github/assets/listing_3_videos_in_row_for_playlists.jpg" alt="Listing 3 videos in a row for playlists">
+
 ### 2- When visiting a channel, only videos and playlists are displayed initially.
 
 You can still scroll down and select "Videos" to access sorting options such as "Most popular", while keeping the 3-videos-per-row layout.
 
 <img src="https://raw.githubusercontent.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/main/.github/assets/showing_only_videos_and_playlists_when_visiting_a_channel.jpg" alt="Showing only videos and
 playlists when visiting a channel">
+
 ### 3- Seek with 1 tap
 
 ( seek 10+/10- without showing the annoying UI with just a single tap ).
@@ -45,6 +48,7 @@ https://github.com/user-attachments/assets/a3bf2067-8bd1-46e4-ad58-1272920859b3
 
 **Note:** This Video recorded on pc with [VaccumTube](https://github.com/shy1132/VacuumTube) and just used my [userScript](https://cdn.jsdelivr.net/npm/@shadowtube/tizentube-noanimations/dist/userScript.js) + used this small python code to show the buttons on the screen when I tap on it [here](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/tizen40_remote_overlay.py).
 The same behaviour EXACTLY happends on Tizen 4.0 ( except that on Tizen 4.0 it doesn't need 2 clicks to open the video like the attached video ) | I used an open source screen recorder [ShareX](https://github.com/ShareX/ShareX) to record the video.
+
 ### 4- change youtube icon to youtube premium or remove youtube icon completely.
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/yt_premium_icon.jpg" alt="Youtube Premium icon">
@@ -52,12 +56,14 @@ The same behaviour EXACTLY happends on Tizen 4.0 ( except that on Tizen 4.0 it d
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/sidebar_options_backgroundcolor.png" alt="Showing only videos and
 playlists when visiting a channel">
+
 ### 6- Added refresh feed button
 
 https://github.com/user-attachments/assets/573f9996-6547-4b88-9b5f-b60e29e2a1a0
 
 **Note:** This Video recorded on pc with [VaccumTube](https://github.com/shy1132/VacuumTube) and just used my [userScript](https://cdn.jsdelivr.net/npm/@shadowtube/tizentube-noanimations/dist/userScript.js) + used this small python code to show the buttons on the screen when I tap on it [here](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/tizen40_remote_overlay.py).
 The same behaviour EXACTLY happends on Tizen 4.0 | I used [ffmpeg command](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/ffmpeg_compression_command.txt) to compress the video to upload it + used an open source screen recorder [ShareX](https://github.com/ShareX/ShareX) to record the video.
+
 ### 7- Replace the English keyboard with QWERTY keyboard.
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/English_QWERTY_keyboard.png" alt="QWERTY English Keyboard">
@@ -75,12 +81,15 @@ I added an option below "Turn off screen" option. It fixes subtitle synchronizat
 **Note:** *Subtitle sync* problem happends because v2.0.1 uses the official youtube app as a wrapper and just injects the user-scripts on it ; any part of the app which needs storage it can't write on the internal storage of the TV, it needs to be specified first in the user-script to be save in javascript localstorage. If you tried using v.2.0.1 without any user-script you won't be able change the language of the interface because it won't be able to write on the internal storage.
 To solve this problem we need to use youtube.com/tv domain directly instead of depending on the official youtube app as a wrapper but this needs engineering and I can't do this step at the moment.
 Enable only the first 4 options in "Fix UI" to not break subtitle sync in most videos.
+
 ### 9- change border color of focused video ( to be lighter to your eyes instead of using the solid white color ).
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/focused_video_border_color.png" alt="Change border color of focused video">
+
 ### 10- Remove the grey line which is on top of the thumbnail of playlist,mix videos.
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/remove_the_line_above_playlists_and_mix_videos.png" width="800" alt="Fix Subtitle Sync">
+
 ### 11- English & Arabic subtitle word-by-word.
 
 I added two separate toggle options under **TizenTube Settings → Miscellaneous Settings**:
@@ -94,6 +103,7 @@ This feature combines the correct text and spelling of the original subtitles wi
 - The word-by-word option is automatically selected by default when enabling subtitles on a supported video ( applies to both English and Arabic ).
 - You can still manually select the original subtitles or auto-generated subtitles.
 - Subtitles are displayed in a continuous rolling style without hiding and recreating the subtitle container whenever a sentence ends.
+
 #### How does it work?
 
 I implemented a custom **Sequence Alignment algorithm using Dynamic Programming, based on Levenshtein Distance (Edit Distance)**, specifically for this feature.
@@ -127,7 +137,9 @@ This means that estimated timing is only used when necessary, rather than applyi
 The algorithm also includes language-specific text normalization for Arabic and English to improve matching accuracy without modifying the original displayed text.
 
 All processing is performed locally on the device without using external AI models, third-party APIs, or additional speech recognition services.
+
 #### Known limitations / Downsides:
+
 - Both original and auto-generated subtitles must be available in the corresponding language.
 - The accuracy of this feature depends on how closely the original subtitles match the auto-generated subtitles.
 - This feature works very well with English videos and many Arabic videos. However, I noticed that it doesn't work reliably with some Arabic tutorial videos because the auto-generated subtitles can be significantly different from the original Arabic subtitles.
@@ -137,7 +149,9 @@ This feature is not a new speech recognition system. It reuses YouTube's existin
 https://github.com/user-attachments/assets/5c06c035-a02d-4aa0-ae3b-eae7e4725b6c
 
 https://github.com/user-attachments/assets/54d68f77-ade2-4d71-87ad-0c52a7596750
+
 I used [ffmpeg command](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/ffmpeg_compression_command.txt) to compress the video to upload it + used an open source screen recorder [ShareX](https://github.com/ShareX/ShareX) to record the video.
+
 ### 12- Disable Automatic Video Title Translation
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/Disable_Automatic_Video_Title_Translation.jpg" width="800" alt="Disable Automatic Video Title Translation">
@@ -145,6 +159,7 @@ I used [ffmpeg command](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-
 ### 13- Display Full Video Title.
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/Display_Full_Video_Title.jpg" width="800" alt="Display Full Video Title">
+
 ### 14- Resume Video After Accidental Exit.
 
 the timestamp stored in RAM when you tap on "Exit" button accidentaly in remote. no request sent.
@@ -156,6 +171,7 @@ https://github.com/user-attachments/assets/bd45afe5-6715-4e79-b18a-f2fd990e54fd
 *Note: this option Doesn't work on Tizen 4.0 , works only on VaccumTube⚠️*
 
 https://github.com/user-attachments/assets/0fbd7666-69b7-4317-9ce9-a112516c14b6
+
 ### 16- "pause" + "play" buttons works on Tizen 4.0 legacy Remote.
 
 you can see its code [here](https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/standalone/service/patch.js)
@@ -165,6 +181,7 @@ you can see its code [here](https://github.com/peteramir/TizenTubeVancedIcon_-Pa
 ### 18- Restoring "Not interested" + "Don't recommend this channel" feature
 
 Note: this feature is still being developing...⏳
+
 ### 19- Black Amoled theme.
 
 **Credits:** [axotube](https://github.com/TizenDroid/axotube) | [userScript github](https://raw.githubusercontent.com/TizenDroid/axotube/refs/heads/main/dist/userScript.js) | [userScript cdn.jsdelivr](https://cdn.jsdelivr.net/gh/TizenDroid/axotube/dist/userScript.js).
@@ -174,15 +191,21 @@ Note: this feature is still being developing...⏳
 **Credits:** [VacuumTube](https://github.com/shy1132/VacuumTube/blob/main/src/preload/modules/adblock.js).
 
 ### 21- Black Amoled theme sidebar.
+
 ### 22- Modified SponsorBlock initialization to fix a memory leak.
 
 I also adapted and improved parts of VacuumTube's SponsorBlock implementation to introduce the following three enhancements:
 
 - **Persistent segment colors when seeking:** SponsorBlock segment colors remain visible on the progress bar while seeking. Additionally, when auto-skip is enabled for a specific category, the same segment is automatically skipped again if the user seeks back into it, without requiring confirmation.
+  
 - **Skip segments immediately upon seeking into them:** SponsorBlock detects when the playback position enters a segment's time range and skips it immediately, without requiring the user to play through the video normally to reach that segment.
+
+  
 - **Improved end-screen handling:** When SponsorBlock skips an "Ending/Credits" segment (or any segment located at the very end of a video), playback now automatically advances to the next video instead of restarting the current one. This is achieved by adjusting the segment's end time to leave the final second of the video unskipped, allowing YouTube's autoplay mechanism to trigger normally.
 This adjustment only applies to segments at the end of the video; segments at the beginning or middle remain completely unaffected. Successfully implemented and tested on Tizen 4.0.
+
 **Credits:** [VacuumTube](https://github.com/shy1132/VacuumTube/blob/main/src/preload/modules/sponsorblock.js) (original implementation adapted and improved).
+
 ### 23- Splitted "Fix UI" option to 6 options
 
 ( I recommend enabling only the first 4 options ) ( enabling "Fix UI" toggle option in [Reis's userScript](https://cdn.jsdelivr.net/npm/@foxreis/tizentube/dist/userScript.js) checks the first 5 options together ):
@@ -193,6 +216,7 @@ This adjustment only applies to segments at the end of the video; segments at th
 - Enable long press.
 - Remove app-quality class.
 - Keep app-quality class.
+  
 ### 24- Fix Long Press on Initial Home Feed
 
 Experimental feature⚠️
@@ -211,6 +235,7 @@ a toggle option to disable whatever you want from these optios:
 - Description
 - Next
 - Previous
+  
 ### 26- Hide: feedback,stats for nerds
 
 a toggle option to disable whatever you want from these optios:
@@ -254,6 +279,7 @@ cd standalone
 mkdir release
 tizenjs build . -t wgt -o release/TizenTube_userScript.wgt --author F:\PETER\TizenBrew\Tizen_Certificate\myprofile9/author.p12 --authorPwd Aa111111 -p public --ignore node_modules,/.*\.wgt$/,/userwidget/,/release/
 ```
+
 ## Credits
 
 Forks I appreciate its work: [axotube](https://github.com/TizenDroid/axotube) | [KrX3D](https://github.com/KrX3D/TizenTube).
@@ -267,5 +293,8 @@ Special thanks to [Reis](https://github.com/reisxd/TizenTube), the original auth
 I brought three of my TizenTube features to YouTube Desktop. Each is available as a userscript or a Chrome extension.
 
 - [**YouTube Desktop Original Video Titles**](https://github.com/peteramir/YouTube-Desktop-Original-Video-Titles) — See original video titles on the Home feed and in search results.
+  
 - [**YouTube Desktop Word by Word Subtitles**](https://github.com/peteramir/YouTube-Desktop-Word-by-Word-Subtitles) — Follow English or Arabic subtitles word by word, with text from manual captions and timing from auto-generated captions.
+
+  
 - [**YouTube Desktop Premium Logo**](https://github.com/peteramir/YouTube-Desktop-Premium-Logo) — Give the desktop header a Premium-style logo that adapts to light and dark themes.
