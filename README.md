@@ -52,6 +52,7 @@ The same behaviour EXACTLY happends on Tizen 4.0 ( except that on Tizen 4.0 it d
 ### 4- change youtube icon to youtube premium or remove youtube icon completely.
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/yt_premium_icon.jpg" alt="Youtube Premium icon">
+
 ### 5- change background color of "Home","Library" icons + remove its background-color.
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/sidebar_options_backgroundcolor.png" alt="Showing only videos and
@@ -69,6 +70,7 @@ The same behaviour EXACTLY happends on Tizen 4.0 | I used [ffmpeg command](https
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/English_QWERTY_keyboard.png" alt="QWERTY English Keyboard">
 
 <img src="https://github.com/peteramir/TizenTubeVancedIcon_-Pause-Play-ButtonsWorkOnTizen-4.0/blob/main/.github/assets/Arabic_keyboard.png" alt="Arabic keyboard">
+
 ### 8- "Fix Subtitle Sync"
 
 I added an option below "Turn off screen" option. It fixes subtitle synchronization issues by setting the subtitle container width to 66% of the TV screen.
