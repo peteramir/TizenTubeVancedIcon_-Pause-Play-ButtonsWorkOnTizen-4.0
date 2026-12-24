@@ -250,6 +250,8 @@ a toggle option to disable whatever you want from these optios:
 
 Credits: [axotube](https://github.com/TizenDroid/axotube)
 
+Note: it doesn't work on my v2.0.1 fork ⚠️ , it only works on [axotube](https://github.com/TizenDroid/axotube) architecture because it uses a local files inside the build .wgt file , I still didn't move completely to it.
+
 ## ⚠️ Disclaimer
 
 **This is an independent, community-developed project and is not affiliated with, endorsed by, or officially associated with Samsung, Tizen, or YouTube.**
