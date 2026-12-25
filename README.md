@@ -190,7 +190,9 @@ Note: this feature is still being developing...⏳
 
 ### 20- Changed code of "Adblock".
 
-**Credits:** [VacuumTube](https://github.com/shy1132/VacuumTube/blob/main/src/preload/modules/adblock.js).
+~~**Credits:** [VacuumTube](https://github.com/shy1132/VacuumTube/blob/main/src/preload/modules/adblock.js).~~
+
+**Credits:** [axotube](https://github.com/TizenDroid/axotube) | [userScript github](https://raw.githubusercontent.com/TizenDroid/axotube/refs/heads/main/dist/userScript.js) | [userScript cdn.jsdelivr](https://cdn.jsdelivr.net/gh/TizenDroid/axotube/dist/userScript.js). ( axotube code have a less buffering while seeking, enable all of its options except SSAI + disable my Adblock code ).
 
 ### 21- Black Amoled theme sidebar.
 
